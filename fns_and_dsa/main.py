@@ -1,4 +1,5 @@
 # main.py
+import utils.session
 from arithmetic_operations import perform_operation
 
 def main():
